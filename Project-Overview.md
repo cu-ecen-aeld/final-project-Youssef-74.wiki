@@ -1,14 +1,12 @@
 # Overview
 
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+The IoT Gateway acts as an intermediary between IoT devices and external systems or networks. It receives data from IoT devices, processes it, stores it as needed, and provides interfaces for users or other systems to interact with the gateway. In a virtual environment like QEMU, you can simulate IoT devices and build a complete gateway system without physical hardware.
 # Target Build System
 
-TBD: Mention whether you plan to use buildroot or Yocto.
+I will use Yocto.
 # Hardware Platform
+I won't use any physical HW because prices of HW is overvalued in my country.
 
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
 # Open Source Projects Used
 
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
