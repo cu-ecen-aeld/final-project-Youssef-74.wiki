@@ -22,5 +22,7 @@ in the beginning some contents will be explored like Mosquitto, Nginx/Apache, We
 
 # Source Code Organization
 
+for now there will be Yocto Repository will be added later.
+
 # Schedule Page
 
