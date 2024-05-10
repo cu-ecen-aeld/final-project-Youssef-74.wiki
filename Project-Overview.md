@@ -1,6 +1,3 @@
-# Project Overview
-
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
 # Overview
 
 TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
