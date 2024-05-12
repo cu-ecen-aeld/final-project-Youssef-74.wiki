@@ -1,6 +1,6 @@
 # Overview
 
-The IoT Gateway acts as an intermediary between IoT devices and external systems or networks. It receives data from IoT devices, processes it, stores it as needed, and provides interfaces for users or other systems to interact with the gateway. In a virtual environment like QEMU, you can simulate IoT devices and build a complete gateway system without physical hardware.
+An IoT gateway is a central hub that connects multiple IoT devices to the cloud or other networks. It processes, filters, and routes data from devices, often implementing security features and providing insights through basic analytics.
 # Target Build System
 
 Yocto project will be used to build the overall project for QEMU.
