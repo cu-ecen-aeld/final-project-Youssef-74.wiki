@@ -39,13 +39,13 @@ The project aims to develop an IoT gateway that interfaces with simulated IoT de
 
 **Open Source Projects:**
 
-    Yocto: For creating the custom embedded Linux image.
-    Python-CAN: For simulating CAN bus communication in Python.
-    SocketCAN: Linux kernel modules and utilities for CAN bus communication.
-    Mosquitto: Open source MQTT broker.
-    Node.js: For developing the web server.
-    React/Vue.js: For developing the web-based user interface.
-    Paho MQTT C++: For MQTT client integration in the IoT gateway.
+    1. Yocto: For creating the custom embedded Linux image.
+    2. Python-CAN: For simulating CAN bus communication in Python.
+    3. SocketCAN: Linux kernel modules and utilities for CAN bus communication.
+    4. Mosquitto: Open source MQTT broker.
+    5. Node.js: For developing the web server.
+    6. React/Vue.js: For developing the web-based user interface.
+    7. Paho MQTT C++: For MQTT client integration in the IoT gateway.
 
 # Previously Discussed Content
 
@@ -56,30 +56,30 @@ Content Reused:
 # New Content
 
 **New Content Covered:**
-    SocketCAN: Discussed in lectures on CAN bus communication.
-    MQTT: Covered in lectures and assignments related to IoT communication protocols.
-    Python-CAN: Implementation of CAN communication in Python for simulating IoT devices.
-    WebSocket: For real-time communication between the web server and web interface.
-    React/Vue.js: Development of dynamic and responsive web interfaces.
+1. SocketCAN: Discussed in lectures on CAN bus communication.
+2. MQTT: Covered in lectures and assignments related to IoT communication protocols.
+3. Python-CAN: Implementation of CAN communication in Python for simulating IoT devices.
+4. WebSocket: For real-time communication between the web server and web interface.
+5. React/Vue.js: Development of dynamic and responsive web interfaces.
 
 **Items Not Yet Discussed:**
 
-    Advanced MQTT usage: Using MQTT for real-time data streaming and handling large numbers of devices.
-    Integration of multiple communication protocols: Combining CAN and MQTT in a single project.
+    1. Advanced MQTT usage: Using MQTT for real-time data streaming and handling large numbers of devices.
+    2. Integration of multiple communication protocols: Combining CAN and MQTT in a single project.
 
 Shared Material
 
 Shared Material:
 
-    Portions of the project may leverage previous coursework on embedded systems and IoT protocols.
-    Previous examples and templates from assignments on Buildroot and SocketCAN.
+    1. Portions of the project may leverage previous coursework on embedded systems and IoT protocols.
+    2. Previous examples and templates from assignments on Buildroot and SocketCAN.
 
 Source Code Organization
 
 Repositories:
 
-    Buildroot Repository: Hosted at [GitHub link for Buildroot repo] (replace with actual link).
-    ApplicationX Repository: Hosted at [GitHub link for ApplicationX repo] (replace with actual link).
+    1. Yocto Repository: Hosted at [GitHub link for Buildroot repo] ().
+    2. ApplicationX Repository: Hosted at [GitHub link for ApplicationX repo] ().
 
 Additional Repositories:
 
@@ -90,4 +90,4 @@ the only member is me Youssef Hasan (Youssef-74)
 
 Schedule Page
 
-Shared Schedule Page: The detailed project schedule can be found at [Link to shared schedule wiki page] (https://github.com/users/Youssef-74/projects/5/views/1?groupedBy%5BcolumnId%5D=112487283).
+Shared Schedule Page: The detailed project schedule can be found at [schedule wiki page](https://github.com/users/Youssef-74/projects/5/views/1?groupedBy%5BcolumnId%5D=112487283).
